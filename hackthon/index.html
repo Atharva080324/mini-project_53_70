@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Social Media Impact Analysis Tool</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Global */
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      min-height: 100vh;
+      color: #fff;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(135deg, rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://images.unsplash.com/photo-1525182008055-f88b95ff7980') center/cover;
+    }
+
+    /* Content */
+    .content h1 {
+      animation: fadeInDown 1.5s ease-in-out;
+    }
+    .content p {
+      animation: fadeInUp 2s ease-in-out;
+    }
+    .content form {
+      animation: zoomIn 2.5s ease-in-out;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from { transform: translateY(-40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">🌐 Social Impact Tool</a>
+    <div>
+      <a class="nav-link d-inline text-white mx-2" href="index.html">Home</a>
+      <a class="nav-link d-inline text-white mx-2" href="dashboard.html">Dashboard</a>
+      <a class="nav-link d-inline text-white mx-2" href="about.html">About</a>
+      <a class="nav-link d-inline text-white mx-2" href="report.html">Report</a>
+      <a class="nav-link d-inline text-white mx-2" href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero Section -->
+  <div class="hero d-flex align-items-center justify-content-center text-center">
+    <div class="content">
+      <h1 class="display-4 fw-bold text-white">Analyze Social Media Impact</h1>
+      <p class="lead text-light">Detect harmful content like fake news, hate speech, and drug promotions</p>
+      <form action="dashboard.html" method="GET" class="mt-4">
+        <input type="text" name="keyword" placeholder="Enter keyword (e.g. drugs, hate)" 
+          class="form-control w-75 mx-auto mb-3 shadow-lg" required>
+        <button type="submit" class="btn btn-warning btn-lg shadow">🚀 Collect Data</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
